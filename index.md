@@ -1,8 +1,8 @@
 # Personvernerklæring for Fakturaskanner
 
-Sist oppdatert: [dato]
+Sist oppdatert: 2027 12 17
 
-Fakturaskanner er laget av [navn eller firma]. Spørsmål? Skriv til [e-post].
+Fakturaskanner er laget av Vitalijus Zudenkovas. Spørsmål? Skriv til vitalijus.zudenkovas@gmail.com.
 
 **Fakturaene dine.** Appen leser fakturaen på enheten din. Bildet, PDF-en og opplysningene i dem sendes ikke til oss eller andre. Appen lagrer ingen historikk. Midlertidige kopier av filen kan ligge i appens hurtigbuffer til de blir erstattet, enheten rydder opp eller du sletter appen.
 
@@ -24,9 +24,9 @@ Fakturaskanner er laget av [navn eller firma]. Spørsmål? Skriv til [e-post].
 
 # Privacy policy for Fakturaskanner
 
-Last updated: [date]
+Last updated: 2027 12 17
 
-Fakturaskanner is made by [name or company]. Questions? Write to [email].
+Fakturaskanner is made by Vitalijus Zudenkovas. Questions? Write to vitalijus.zudenkovas@gmail.com.
 
 **Your invoices.** The app reads the invoice on your device. The image, the PDF and the details in them are not sent to us or anyone else. The app keeps no history. Temporary copies of the file may stay in the app's cache until they are replaced, the device clears them or you delete the app.
 
